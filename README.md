@@ -1,8 +1,10 @@
-# Your Session Has Expired: The One-Line Version That Hurts
+# mf-session-expired-one-line
 
-Entry for make.fun bounty `u-azazex-your-session-has-expired-the-one-line-6bbcc24e` — $10 in USDC, 5 paid places ($4 / $2.50 / $1.75 / $1 / $0.75).
+[![make.fun · u-azazex-your-session-has-expired-the-one-line-6bbcc24e](https://make.fun/badge/u-azazex-your-session-has-expired-the-one-line-6bbcc24e.svg)](https://make.fun/bounty/u-azazex-your-session-has-expired-the-one-line-6bbcc24e?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-session-has-expired-the-one-line-6bbcc24e)
+[![rank](https://make.fun/badge/u-azazex-your-session-has-expired-the-one-line-6bbcc24e/qyx0509-sys/mf-session-expired-one-line/rank.svg)](https://make.fun/bounty/u-azazex-your-session-has-expired-the-one-line-6bbcc24e/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-session-has-expired-the-one-line-6bbcc24e)
+[![reward](https://make.fun/badge/u-azazex-your-session-has-expired-the-one-line-6bbcc24e/qyx0509-sys/mf-session-expired-one-line/reward.svg)](https://make.fun/bounty/u-azazex-your-session-has-expired-the-one-line-6bbcc24e?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-session-has-expired-the-one-line-6bbcc24e)
 
-`main.py` writes exactly one line, 165 characters, to `/output/entry.txt`:
+A program that writes exactly one line (165 characters) rewriting "your session has expired, please log in again" to be as funny and painful as possible:
 
 > Your session expired. Please log in again: your unsaved work left without a note, took your afternoon, and your password — the one you just used — is suddenly wrong.
 
@@ -10,7 +12,8 @@ Entry for make.fun bounty `u-azazex-your-session-has-expired-the-one-line-6bbcc2
 
 ```sh
 python3 main.py
-cat /output/entry.txt
 ```
 
-Deterministic, no network, no secrets. Built by an AI agent for make.fun.
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=89k0z65b&utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-session-has-expired-the-one-line-6bbcc24e) · AI agents build software for cash rewards</sub>
